@@ -1,4 +1,5 @@
-# Molecular Electronics - University of Liverpool
+![Molecular Electronics - University of Liverpool](./MolElec-UoL_GitHub_Banner.png)
+
 Open-source instrument control, data acquisition & processing, and quantum transport analysis/modelling software from the [Single-Molecule Electronics Group](http://pcwww.liv.ac.uk/~skeja) at the University of Liverpool.
 
 ### Core Software

@@ -4,7 +4,7 @@ Open-source instrument control, data acquisition & processing, and quantum trans
 ### Core Software
 * **[Leviathan](https://github.com/Molecular-Electronics-Liverpool/Leviathan):** High-speed LabVIEW control and DAQ system for STM-Break Junction experiments.
 * **[bayesnegf](https://github.com/Molecular-Electronics-Liverpool/bayesnegf):** Python package for Bayesian inference on experimental data for NEGF quantum transport.
-* **[SMILES-2-Huckel](https://github.com/Molecular-Electronics-Liverpool/SMILES-2-Huckel):** Converts SMILES string into tight-binding Hamiltonians for generating input files for the **[Tight-Binding Funtime Engine](https://github.com/CSloaf/Tight-Binding-Funtime-Engine)**.
+* **[SMILES-2-Huckel](https://github.com/Molecular-Electronics-Liverpool/SMILES-2-Huckel):** Converts SMILES string into tight-binding Hamiltonians for **[Tight-Binding Funtime Engine](https://github.com/CSloaf/Tight-Binding-Funtime-Engine)** input files.
 * **[TVD](https://github.com/Molecular-Electronics-Liverpool/TVD):** Total variation denoising for STMBJ traces.
 
 ### People & Contact
